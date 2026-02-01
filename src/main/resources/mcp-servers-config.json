@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "mcp-server-basic-demo": {
+      "command": "C:\\Program Files\\Java\\jdk-24\\bin\\java",
+      "args": [
+        "-jar",
+        "C:\\Users\\tinum\\IdeaProjects\\mcp-server-basic-demo\\target\\mcp-server-basic-demo-0.0.1-SNAPSHOT.jar"
+      ]
+    }
+  }
+}
